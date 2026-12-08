@@ -1,0 +1,1 @@
+dane_hotdeck.to_csv("dane_po_imputacji.csv", index=False)
